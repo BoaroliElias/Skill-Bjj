@@ -4,6 +4,7 @@ import 'providers/auth_provider.dart';
 import 'providers/treino_provider.dart';
 import 'screens/login_screen.dart';
 import 'screens/home_screen.dart';
+import 'utils/app_theme.dart';
 
 void main() {
   runApp(const BjjApp());
@@ -22,10 +23,7 @@ class BjjApp extends StatelessWidget {
       child: MaterialApp(
         title: 'BJJ Training App',
         debugShowCheckedModeBanner: false,
-        theme: ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
-          useMaterial3: true,
-        ),
+        theme: AppTheme.lightTheme,
         home: const AuthWrapper(),
       ),
     );

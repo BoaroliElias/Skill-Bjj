@@ -74,6 +74,12 @@ class TreinoProvider with ChangeNotifier {
       // Se falhar a API, usar dados locais
       try {
         _treinos = await _localDbService.getTreinos();
+        // Se conseguiu carregar do local, não mostrar erro
+        if (_treinos.isNotEmpty) {
+          _errorMessage = null;
+        } else {
+          _errorMessage = 'Erro ao carregar treinos. Verifique sua conexão.';
+        }
       } catch (localError) {
         _errorMessage = 'Erro ao carregar treinos: ${e.toString()}';
       }

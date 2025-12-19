@@ -31,7 +31,7 @@ Criar um aplicativo completo de acompanhamento de treinos de Jiu-Jitsu que seja:
 - [x] Criar projeto Flutter inicial
 - [x] Configurar dependências base (provider, dio, sqflite)
 - [x] Estrutura de pastas (models, services, screens, widgets)
-- [ ] Tema e cores do app
+- [ ] Tema e cores do app (próxima etapa)
 
 #### Sprint 1.3: Setup Backend .NET 8
 - [x] Criar projeto ASP.NET Core Web API
@@ -93,45 +93,45 @@ Criar um aplicativo completo de acompanhamento de treinos de Jiu-Jitsu que seja:
 #### Sprint 3.2: Frontend - Lista de Treinos
 - [x] Modelo Treino (local)
 - [x] Service de Treinos (API)
-- [ ] Provider de Treinos
-- [ ] Tela de lista de treinos
-- [ ] Card de treino (widget)
-- [ ] Pull to refresh
-- [ ] Loading states
-- [ ] Empty states
+- [x] Provider de Treinos
+- [x] Tela de lista de treinos
+- [x] Card de treino (widget)
+- [x] Pull to refresh
+- [x] Loading states
+- [x] Empty states
 
 #### Sprint 3.3: Frontend - Detalhes e Criação
-- [ ] Tela de detalhes do treino
-- [ ] Tela de criar/editar treino
-- [ ] Formulário de treino
-- [ ] Seleção de técnicas
-- [ ] Validação de formulário
-- [ ] Navegação entre telas
+- [x] Tela de detalhes do treino
+- [x] Tela de criar/editar treino
+- [x] Formulário de treino
+- [x] Seleção de técnicas
+- [x] Validação de formulário
+- [x] Navegação entre telas
 
 #### Sprint 3.4: Banco Local (SQLite)
 - [x] Configurar sqflite
 - [x] Criar tabelas locais (treinos, tecnicas)
-- [ ] Service de armazenamento local
-- [ ] Sincronização básica (salvar local primeiro)
+- [x] Service de armazenamento local
+- [x] Sincronização básica (salvar local primeiro)
 
 ---
 
 ### FASE 4: Sincronização (Semana 6)
 
 #### Sprint 4.1: Estratégia Offline-First
-- [ ] Carregar dados do SQLite ao iniciar
-- [ ] Service de sincronização
-- [ ] Fila de sincronização (pendentes)
-- [ ] Sincronização em background
-- [ ] Resolução de conflitos
-- [ ] Indicador de status de sync
+- [x] Carregar dados do SQLite ao iniciar
+- [x] Service de sincronização
+- [x] Fila de sincronização (pendentes)
+- [x] Sincronização em background
+- [x] Resolução de conflitos
+- [x] Indicador de status de sync (básico)
 
 #### Sprint 4.2: Melhorias de UX
-- [ ] Feedback visual de sincronização
-- [ ] Tratamento de erros de rede
-- [ ] Retry automático
-- [ ] Modo offline detectado
-- [ ] Mensagens ao usuário
+- [x] Feedback visual de sincronização (básico)
+- [x] Tratamento de erros de rede (básico)
+- [x] Retry automático
+- [ ] Modo offline detectado (melhorar)
+- [x] Mensagens ao usuário (básico)
 
 ---
 
@@ -210,5 +210,10 @@ Criar um aplicativo completo de acompanhamento de treinos de Jiu-Jitsu que seja:
 ---
 
 **Última atualização**: Janeiro 2025  
-**Status**: Fase 1 - Setup Completo ✅ | Fase 2 - Em Progresso
+**Status**: 
+- ✅ Fase 1 - Setup Completo
+- ✅ Fase 2 - Autenticação Completa
+- ✅ Fase 3 - Core Treinos Completo
+- ✅ Fase 4 - Sincronização Implementada
+- 🔄 Fase 5 - Refinamentos (Próxima Etapa)
 

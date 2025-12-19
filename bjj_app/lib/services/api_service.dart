@@ -141,15 +141,31 @@ class ApiService {
   String _handleError(dynamic error) {
     if (error is DioException) {
       if (error.response != null) {
-        return error.response?.data['mensagem'] ?? 'Erro na requisição';
+        final statusCode = error.response?.statusCode;
+        final data = error.response?.data;
+        
+        if (statusCode == 401) {
+          return 'Sessão expirada. Faça login novamente.';
+        }
+        if (statusCode == 404) {
+          return 'Recurso não encontrado.';
+        }
+        if (statusCode == 500) {
+          return 'Erro no servidor. Tente novamente mais tarde.';
+        }
+        
+        return data?['mensagem'] ?? data?['message'] ?? 'Erro na requisição';
       } else if (error.type == DioExceptionType.connectionTimeout ||
-          error.type == DioExceptionType.receiveTimeout) {
-        return 'Timeout na conexão';
+          error.type == DioExceptionType.receiveTimeout ||
+          error.type == DioExceptionType.sendTimeout) {
+        return 'Tempo de conexão esgotado. Verifique sua internet.';
       } else if (error.type == DioExceptionType.connectionError) {
         return 'Erro de conexão. Verifique sua internet.';
+      } else if (error.type == DioExceptionType.cancel) {
+        return 'Requisição cancelada.';
       }
     }
-    return 'Erro desconhecido';
+    return 'Erro desconhecido: ${error.toString()}';
   }
 }
 
